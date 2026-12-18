@@ -147,17 +147,5 @@ civic/
 Submitted → Assigned to Worker → In Progress → Resolved → Closed
 ```
 
----
-
-## 👨‍💻 Team Members
-
-| #   | Name                     |
-| --- | ------------------------ |
-| 1   | **Himanshu Firke**       |
-| 2   | **Shivraj Yadav**        |
-| 3   | **Kandarp Patil**        |
-| 4   | **Shivprasad Dongapure** |
-
----
 
 > Built with ❤️ for smarter cities and better civic engagement.
